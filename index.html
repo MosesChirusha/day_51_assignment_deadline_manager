@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 51 · Deadline manager (countdowns)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>
+            Deadline tracker 
+            <span>with countdowns</span>
+        </h1>
+        <div class="sub">
+            Never miss an assignment – live countdown, urgency colours & easy management.
+        </div>
+
+        <!-- ADD new assignment panel -->
+        <div class="add-panel">
+            <div class="field">
+                <label>Assignment</label>
+                <input type="text" id="assignmentInput" placeholder="e.g. History essay" maxlength="50">
+            </div>
+            <div class="field">
+                <label>Due date & time</label>
+                <input type="datetime-local" id="dateInput" step="60">
+            </div>
+            <button id="addBtn">
+                <span style="font-size:1.4rem;">+</span> Add deadline
+            </button>
+        </div>
+
+        <!-- list header -->
+        <div class="grid-header">
+            <div>Assignment</div>
+            <div>Due (local)</div>
+            <div>Countdown</div>
+            <div>Status</div>
+            <div style="text-align:end;">Remove</div>
+        </div>
+
+        <!-- assignments container -->
+        <div id="deadlineList" class="deadline-list">
+            <!-- dynamically filled by JS -->
+        </div>
+
+        <!-- summary + live ticks -->
+        <div class="footer-stats" id="statsFooter">
+            <span>⏰ <span id="totalAssignments">0</span> deadlines</span>
+            <span class="badge" id="nextDeadlineMsg">—</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
