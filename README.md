@@ -1,4 +1,4 @@
-# ⏰ Day 51: Assignment Deadline Manager
+# Day 51: Assignment Deadline Manager
 
 A sleek, real-time deadline tracker built with vanilla JavaScript that helps students manage assignments with live countdowns and visual urgency indicators.
 
